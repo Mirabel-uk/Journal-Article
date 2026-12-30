@@ -1,0 +1,85 @@
+Scenario,Model,Strategy,Threshold,TS,Recall
+Base case (GDM screening),Random Forest,Fixed transported,0.45,0.32190349295589327,0.5708955223880597
+Base case (GDM screening),Random Forest,Quantile-matched,0.45,0.32190349295589327,0.5708955223880597
+Base case (GDM screening),Random Forest,Clinical-constraint,0.33,0.238893719380588,0.8134328358208955
+Base case (GDM screening),Random Forest,TS-minimised,0.04,0.1876057572028404,0.9850746268656716
+Base case (GDM screening),TabTransformer,Fixed transported,0.05,0.18282701699372794,0.9626865671641791
+Base case (GDM screening),TabTransformer,Quantile-matched,0.56,0.2783549123554361,0.664179104477612
+Base case (GDM screening),TabTransformer,Clinical-constraint,0.54,0.2565608882196919,0.8059701492537313
+Base case (GDM screening),TabTransformer,TS-minimised,0.01,0.17722628560283551,0.9776119402985075
+Base case (GDM screening),Logistic Regression,Fixed transported,0.3,0.29572557964999624,0.47761194029850745
+Base case (GDM screening),Logistic Regression,Quantile-matched,0.01,0.20902075730608805,0.6977611940298507
+Base case (GDM screening),Logistic Regression,Clinical-constraint,0.01,0.20902075730608805,0.6977611940298507
+Base case (GDM screening),Logistic Regression,TS-minimised,0.01,0.20902075730608805,0.6977611940298507
+Recall-dominant,Random Forest,Fixed transported,0.45,0.3373791681247596,0.5708955223880597
+Recall-dominant,Random Forest,Quantile-matched,0.45,0.3373791681247596,0.5708955223880597
+Recall-dominant,Random Forest,Clinical-constraint,0.33,0.19452688126361084,0.8134328358208955
+Recall-dominant,Random Forest,TS-minimised,0.04,0.10727981828305902,0.9850746268656716
+Recall-dominant,TabTransformer,Fixed transported,0.05,0.10794766979415298,0.9626865671641791
+Recall-dominant,TabTransformer,Quantile-matched,0.56,0.28833542093081416,0.664179104477612
+Recall-dominant,TabTransformer,Clinical-constraint,0.54,0.22234238991494493,0.8059701492537313
+Recall-dominant,TabTransformer,TS-minimised,0.01,0.09790539115544855,0.9776119402985075
+Recall-dominant,Logistic Regression,Fixed transported,0.3,0.3678080054543083,0.47761194029850745
+Recall-dominant,Logistic Regression,Quantile-matched,0.01,0.2314883726479218,0.6977611940298507
+Recall-dominant,Logistic Regression,Clinical-constraint,0.01,0.2314883726479218,0.6977611940298507
+Recall-dominant,Logistic Regression,TS-minimised,0.01,0.2314883726479218,0.6977611940298507
+Specificity-focused,Random Forest,Fixed transported,0.45,0.30084734924610984,0.5708955223880597
+Specificity-focused,Random Forest,Quantile-matched,0.45,0.30084734924610984,0.5708955223880597
+Specificity-focused,Random Forest,Clinical-constraint,0.33,0.30634503835737176,0.8134328358208955
+Specificity-focused,Random Forest,TS-minimised,0.04,0.3416101290968561,0.9850746268656716
+Specificity-focused,TabTransformer,Fixed transported,0.05,0.31963873087274336,0.9626865671641791
+Specificity-focused,TabTransformer,Quantile-matched,0.56,0.2522651336971381,0.664179104477612
+Specificity-focused,TabTransformer,Clinical-constraint,0.54,0.2840293185166178,0.8059701492537313
+Specificity-focused,TabTransformer,TS-minimised,0.01,0.32502307410871656,0.9776119402985075
+Specificity-focused,Logistic Regression,Fixed transported,0.3,0.20392236815587728,0.47761194029850745
+Specificity-focused,Logistic Regression,Quantile-matched,0.01,0.19204739655823777,0.6977611940298507
+Specificity-focused,Logistic Regression,Clinical-constraint,0.01,0.19204739655823777,0.6977611940298507
+Specificity-focused,Logistic Regression,TS-minimised,0.01,0.19204739655823777,0.6977611940298507
+Net-benefit-dominant,Random Forest,Fixed transported,0.45,0.3222199255693646,0.5708955223880597
+Net-benefit-dominant,Random Forest,Quantile-matched,0.45,0.3222199255693646,0.5708955223880597
+Net-benefit-dominant,Random Forest,Clinical-constraint,0.33,0.23267206826497744,0.8134328358208955
+Net-benefit-dominant,Random Forest,TS-minimised,0.04,0.15242841720210992,0.9850746268656716
+Net-benefit-dominant,TabTransformer,Fixed transported,0.05,0.15509757878404132,0.9626865671641791
+Net-benefit-dominant,TabTransformer,Quantile-matched,0.56,0.28794173777378157,0.664179104477612
+Net-benefit-dominant,TabTransformer,Clinical-constraint,0.54,0.2701780638017446,0.8059701492537313
+Net-benefit-dominant,TabTransformer,TS-minimised,0.01,0.1456995886708116,0.9776119402985075
+Net-benefit-dominant,Logistic Regression,Fixed transported,0.3,0.29249556246627334,0.47761194029850745
+Net-benefit-dominant,Logistic Regression,Quantile-matched,0.01,0.19928316252514203,0.6977611940298507
+Net-benefit-dominant,Logistic Regression,Clinical-constraint,0.01,0.19928316252514203,0.6977611940298507
+Net-benefit-dominant,Logistic Regression,TS-minimised,0.01,0.19928316252514203,0.6977611940298507
+Recall +30% (renormalised),Random Forest,Fixed transported,0.45,0.32949320884436584,0.5708955223880597
+Recall +30% (renormalised),Random Forest,Quantile-matched,0.45,0.32949320884436584,0.5708955223880597
+Recall +30% (renormalised),Random Forest,Clinical-constraint,0.33,0.22939119885575374,0.8134328358208955
+Recall +30% (renormalised),Random Forest,TS-minimised,0.04,0.16980209713424763,0.9850746268656716
+Recall +30% (renormalised),TabTransformer,Fixed transported,0.05,0.16528822388590023,0.9626865671641791
+Recall +30% (renormalised),TabTransformer,Quantile-matched,0.56,0.2825639300324147,0.664179104477612
+Recall +30% (renormalised),TabTransformer,Clinical-constraint,0.54,0.24791308225663033,0.8059701492537313
+Recall +30% (renormalised),TabTransformer,TS-minimised,0.01,0.15868842373678252,0.9776119402985075
+Recall +30% (renormalised),Logistic Regression,Fixed transported,0.3,0.3180627934217474,0.47761194029850745
+Recall +30% (renormalised),Logistic Regression,Quantile-matched,0.01,0.21706035342918553,0.6977611940298507
+Recall +30% (renormalised),Logistic Regression,Clinical-constraint,0.01,0.21706035342918553,0.6977611940298507
+Recall +30% (renormalised),Logistic Regression,TS-minimised,0.01,0.21706035342918553,0.6977611940298507
+Recall -30% (renormalised),Random Forest,Fixed transported,0.45,0.31224385455238274,0.5708955223880597
+Recall -30% (renormalised),Random Forest,Quantile-matched,0.45,0.31224385455238274,0.5708955223880597
+Recall -30% (renormalised),Random Forest,Clinical-constraint,0.33,0.25098783641219524,0.8134328358208955
+Recall -30% (renormalised),Random Forest,TS-minimised,0.04,0.2102649609265039,0.9850746268656716
+Recall -30% (renormalised),TabTransformer,Fixed transported,0.05,0.2051491173127814,0.9626865671641791
+Recall -30% (renormalised),TabTransformer,Quantile-matched,0.56,0.2729979807665543,0.664179104477612
+Recall -30% (renormalised),TabTransformer,Clinical-constraint,0.54,0.267567186718134,0.8059701492537313
+Recall -30% (renormalised),TabTransformer,TS-minimised,0.01,0.200819927977812,0.9776119402985075
+Recall -30% (renormalised),Logistic Regression,Fixed transported,0.3,0.26729639848594927,0.47761194029850745
+Recall -30% (renormalised),Logistic Regression,Quantile-matched,0.01,0.19878854405850946,0.6977611940298507
+Recall -30% (renormalised),Logistic Regression,Clinical-constraint,0.01,0.19878854405850946,0.6977611940298507
+Recall -30% (renormalised),Logistic Regression,TS-minimised,0.01,0.19878854405850946,0.6977611940298507
+Equal weights,Random Forest,Fixed transported,0.45,0.26670566672437956,0.5708955223880597
+Equal weights,Random Forest,Quantile-matched,0.45,0.26670566672437956,0.5708955223880597
+Equal weights,Random Forest,Clinical-constraint,0.33,0.2344089648643615,0.8134328358208955
+Equal weights,Random Forest,TS-minimised,0.04,0.2277327684317518,0.9850746268656716
+Equal weights,TabTransformer,Fixed transported,0.05,0.2249880268542103,0.9626865671641791
+Equal weights,TabTransformer,Quantile-matched,0.56,0.23671898443175318,0.664179104477612
+Equal weights,TabTransformer,Clinical-constraint,0.54,0.24087321804997633,0.8059701492537313
+Equal weights,TabTransformer,TS-minimised,0.01,0.22489786512299395,0.9776119402985075
+Equal weights,Logistic Regression,Fixed transported,0.3,0.2286627014993908,0.47761194029850745
+Equal weights,Logistic Regression,Quantile-matched,0.01,0.18758778735707926,0.6977611940298507
+Equal weights,Logistic Regression,Clinical-constraint,0.01,0.18758778735707926,0.6977611940298507
+Equal weights,Logistic Regression,TS-minimised,0.01,0.18758778735707926,0.6977611940298507

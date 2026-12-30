@@ -1,0 +1,8 @@
+Quantity,Value
+Records,3525
+Distinct predictor vectors (groups),3170
+Records sharing a predictor vector with at least one other record,493
+Duplicate groups (size > 1),138
+Largest group size,17
+Groups whose records carry different outcome labels,0
+Exact duplicates on all 16 recorded variables,8

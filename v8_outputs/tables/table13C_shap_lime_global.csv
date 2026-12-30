@@ -1,0 +1,3 @@
+Model,SHAP ranking,LIME ranking,Global top-3 Jaccard,Global Spearman
+Random Forest,glucose > bmi > dia_bp > age > pregnancies,glucose > bmi > dia_bp > age > pregnancies,1.0,0.9999999999999999
+TabTransformer,glucose > bmi > dia_bp > age > pregnancies,glucose > bmi > dia_bp > age > pregnancies,1.0,0.9999999999999999

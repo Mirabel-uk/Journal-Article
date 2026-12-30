@@ -1,0 +1,43 @@
+Scenario,Model,Grid,tau*,Recall,Specificity,At floor
+Base case (GDM screening),Random Forest,Original (0.01-0.99),0.04,0.9850746268656716,0.184,False
+Base case (GDM screening),Random Forest,Extended (0.0001-0.99),0.04,0.9850746268656716,0.184,False
+Base case (GDM screening),TabTransformer,Original (0.01-0.99),0.01,0.9776119402985075,0.22,True
+Base case (GDM screening),TabTransformer,Extended (0.0001-0.99),0.008913,0.9776119402985075,0.22,False
+Base case (GDM screening),Logistic Regression,Original (0.01-0.99),0.01,0.6977611940298507,0.764,True
+Base case (GDM screening),Logistic Regression,Extended (0.0001-0.99),0.000316,0.9477611940298507,0.486,False
+Recall-dominant,Random Forest,Original (0.01-0.99),0.06,0.9813432835820896,0.188,False
+Recall-dominant,Random Forest,Extended (0.0001-0.99),0.06,0.9813432835820896,0.188,False
+Recall-dominant,TabTransformer,Original (0.01-0.99),0.01,0.9776119402985075,0.22,True
+Recall-dominant,TabTransformer,Extended (0.0001-0.99),0.008913,0.9776119402985075,0.22,False
+Recall-dominant,Logistic Regression,Original (0.01-0.99),0.01,0.6977611940298507,0.764,True
+Recall-dominant,Logistic Regression,Extended (0.0001-0.99),0.000141,0.9626865671641791,0.408,False
+Specificity-focused,Random Forest,Original (0.01-0.99),0.41,0.6567164179104478,0.636,False
+Specificity-focused,Random Forest,Extended (0.0001-0.99),0.41,0.6567164179104478,0.636,False
+Specificity-focused,TabTransformer,Original (0.01-0.99),0.56,0.664179104477612,0.776,False
+Specificity-focused,TabTransformer,Extended (0.0001-0.99),0.56,0.664179104477612,0.776,False
+Specificity-focused,Logistic Regression,Original (0.01-0.99),0.04,0.6082089552238806,0.84,False
+Specificity-focused,Logistic Regression,Extended (0.0001-0.99),0.008913,0.7201492537313433,0.754,False
+Net-benefit-dominant,Random Forest,Original (0.01-0.99),0.04,0.9850746268656716,0.184,False
+Net-benefit-dominant,Random Forest,Extended (0.0001-0.99),0.007079,0.9888059701492538,0.142,False
+Net-benefit-dominant,TabTransformer,Original (0.01-0.99),0.01,0.9776119402985075,0.22,True
+Net-benefit-dominant,TabTransformer,Extended (0.0001-0.99),0.008913,0.9776119402985075,0.22,False
+Net-benefit-dominant,Logistic Regression,Original (0.01-0.99),0.01,0.6977611940298507,0.764,True
+Net-benefit-dominant,Logistic Regression,Extended (0.0001-0.99),0.000316,0.9477611940298507,0.486,False
+Recall +30% (renormalised),Random Forest,Original (0.01-0.99),0.04,0.9850746268656716,0.184,False
+Recall +30% (renormalised),Random Forest,Extended (0.0001-0.99),0.04,0.9850746268656716,0.184,False
+Recall +30% (renormalised),TabTransformer,Original (0.01-0.99),0.01,0.9776119402985075,0.22,True
+Recall +30% (renormalised),TabTransformer,Extended (0.0001-0.99),0.008913,0.9776119402985075,0.22,False
+Recall +30% (renormalised),Logistic Regression,Original (0.01-0.99),0.01,0.6977611940298507,0.764,True
+Recall +30% (renormalised),Logistic Regression,Extended (0.0001-0.99),0.000316,0.9477611940298507,0.486,False
+Recall -30% (renormalised),Random Forest,Original (0.01-0.99),0.04,0.9850746268656716,0.184,False
+Recall -30% (renormalised),Random Forest,Extended (0.0001-0.99),0.04,0.9850746268656716,0.184,False
+Recall -30% (renormalised),TabTransformer,Original (0.01-0.99),0.01,0.9776119402985075,0.22,True
+Recall -30% (renormalised),TabTransformer,Extended (0.0001-0.99),0.008913,0.9776119402985075,0.22,False
+Recall -30% (renormalised),Logistic Regression,Original (0.01-0.99),0.01,0.6977611940298507,0.764,True
+Recall -30% (renormalised),Logistic Regression,Extended (0.0001-0.99),0.000562,0.9216417910447762,0.538,False
+Equal weights,Random Forest,Original (0.01-0.99),0.04,0.9850746268656716,0.184,False
+Equal weights,Random Forest,Extended (0.0001-0.99),0.04,0.9850746268656716,0.184,False
+Equal weights,TabTransformer,Original (0.01-0.99),0.03,0.9664179104477612,0.248,False
+Equal weights,TabTransformer,Extended (0.0001-0.99),0.03,0.9664179104477612,0.248,False
+Equal weights,Logistic Regression,Original (0.01-0.99),0.01,0.6977611940298507,0.764,True
+Equal weights,Logistic Regression,Extended (0.0001-0.99),0.000891,0.8992537313432836,0.576,False

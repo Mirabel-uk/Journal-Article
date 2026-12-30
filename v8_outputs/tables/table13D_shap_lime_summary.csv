@@ -1,0 +1,3 @@
+Model,Top-1 overlap (mean),Top-1 overlap (std),Top-2 overlap (mean),Top-2 overlap (std),Top-3 overlap (mean),Top-3 overlap (std),Spearman SHAP-LIME (mean),Spearman SHAP-LIME (std),Sign agreement (mean),Sign agreement (std),SHAP perturbation Spearman (mean),SHAP perturbation Spearman (std)
+Random Forest,0.8,0.404,0.76,0.252,0.833,0.168,0.736,0.227,0.852,0.166,0.958,0.091
+TabTransformer,0.72,0.454,0.75,0.272,0.787,0.175,0.694,0.287,0.796,0.159,0.952,0.146

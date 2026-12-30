@@ -1,0 +1,4 @@
+Partition,Records,Share,GDM positive,Prevalence,Duplicate groups
+Train-main,2543,0.721,985,0.387,2283
+Calibration,273,0.077,110,0.403,253
+Test,709,0.201,277,0.391,634

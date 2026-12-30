@@ -1,0 +1,4 @@
+Model,tau0,Reload max |diff|,Reload check,Fingerprint,Against official run
+Random Forest,0.45,0.0,PASS,a77376773dff3d04,MATCH
+TabTransformer,0.05,0.0,PASS,980a27d6843ec0d4,MATCH
+Logistic Regression,0.3,0.0,PASS,e3f39854d8ef066b,MATCH

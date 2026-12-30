@@ -1,0 +1,6 @@
+Feature,PSI (train-main vs PIMA),Shift
+age,0.5326,Major
+pregnancies,0.1118,Moderate
+bmi,1.0983,Major
+dia_bp,0.4926,Major
+glucose,4.9619,Major

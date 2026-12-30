@@ -1,0 +1,3 @@
+Model,Seeds,Instances,Top-3 Jaccard mean,Top-3 Jaccard min,Spearman mean,Spearman min,Global ranking
+Random Forest,5,50,1.0,1.0,0.9999999999999998,0.9999999999999999,glucose > bmi > dia_bp > age > pregnancies
+TabTransformer,5,50,1.0,1.0,0.96,0.8999999999999998,glucose > bmi > dia_bp > age > pregnancies

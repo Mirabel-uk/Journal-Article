@@ -1,0 +1,8 @@
+Scenario,Random Forest,TabTransformer,Logistic Regression
+Base case (GDM screening),TS-minimised (0.04),TS-minimised (0.01),Quantile-matched (0.01)
+Recall-dominant,TS-minimised (0.04),TS-minimised (0.01),Quantile-matched (0.01)
+Specificity-focused,Fixed transported (0.45),Quantile-matched (0.56),Quantile-matched (0.01)
+Net-benefit-dominant,TS-minimised (0.04),TS-minimised (0.01),Quantile-matched (0.01)
+Recall +30% (renormalised),TS-minimised (0.04),TS-minimised (0.01),Quantile-matched (0.01)
+Recall -30% (renormalised),TS-minimised (0.04),TS-minimised (0.01),Quantile-matched (0.01)
+Equal weights,TS-minimised (0.04),TS-minimised (0.01),Quantile-matched (0.01)
